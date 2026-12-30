@@ -1,0 +1,15 @@
+# Source-only allowlist
+*
+!.gitignore
+!README.md
+!app.py
+!launch.py
+!prepare.py
+!train.py
+!storage.py
+!schema.sql
+!run.bat
+!test_project.py
+!test_launcher.py
+!requirements.txt
+!requirements-lock.txt
